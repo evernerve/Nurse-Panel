@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nursing Station</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='panel.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Nursing Station</h1>
+    <p id="summary">Connecting…</p>
+  </header>
+  <main>
+    <section id="beds" aria-label="Beds"></section>
+    <aside>
+      <h2>Next up</h2>
+      <ol id="queue"></ol>
+    </aside>
+  </main>
+  <script src="{{ url_for('static', filename='panel.js') }}"></script>
+</body>
+</html>
